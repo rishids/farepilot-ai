@@ -1,0 +1,194 @@
+.app {
+  max-width: 900px;
+  margin: auto;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(180deg, #0b1220, #111827);
+  color: #ffffff;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont;
+}
+
+/* Header */
+.header {
+  text-align: center;
+  padding: 18px;
+  font-size: 26px;
+  font-weight: 700;
+  border-bottom: 1px solid #1f2937;
+}
+
+.header span {
+  color: #3b82f6;
+}
+
+.header p {
+  font-size: 14px;
+  opacity: 0.8;
+  margin-top: 4px;
+}
+
+/* Chat area */
+.chat {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Chat bubbles */
+.bubble {
+  max-width: 72%;
+  padding: 14px 16px;
+  border-radius: 14px;
+  font-size: 15px;
+  line-height: 1.6;
+  white-space: pre-line;
+}
+
+.bubble.user {
+  align-self: flex-end;
+  background: #3b82f6;
+}
+
+.bubble.assistant {
+  align-self: flex-start;
+  background: #1f2937;
+}
+
+/* Suggestions */
+.suggestions {
+  display: flex;
+  gap: 10px;
+  padding: 10px;
+  border-top: 1px solid #1f2937;
+}
+
+.suggestions button {
+  background: #1f2937;
+  color: #ffffff;
+  border: none;
+  border-radius: 999px;
+  padding: 8px 14px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.suggestions button:hover {
+  background: #374151;
+}
+
+/* Input area */
+.inputBox {
+  display: flex;
+  gap: 10px;
+  padding: 15px;
+  border-top: 1px solid #1f2937;
+}
+
+.inputBox input {
+  flex: 1;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #374151;
+  background: #020617;
+  color: #ffffff;
+  font-size: 15px;
+  outline: none;
+}
+
+.inputBox button {
+  background: #3b82f6;
+  color: #ffffff;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 10px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.inputBox button:hover {
+  background: #2563eb;
+}
+.summary {
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+
+.tips {
+  margin: 8px 0 12px;
+  padding-left: 18px;
+}
+
+.tips li {
+  margin-bottom: 4px;
+}
+
+.price-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.price-table th,
+.price-table td {
+  padding: 6px 8px;
+  border-bottom: 1px solid #374151;
+}
+
+.price-table th {
+  color: #93c5fd;
+  text-align: left;
+}
+.flight-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.flight-card {
+  background: #020617;
+  border: 1px solid #1f2937;
+  border-radius: 12px;
+  padding: 12px;
+}
+
+.flight-header {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 600;
+}
+
+.airline {
+  color: #e5e7eb;
+}
+
+.price {
+  color: #22c55e;
+}
+
+.notes {
+  margin-top: 6px;
+  font-size: 13px;
+  opacity: 0.8;
+}
+.followups {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+.followups button {
+  background: #1f2937;
+  border: none;
+  border-radius: 999px;
+  padding: 6px 12px;
+  font-size: 13px;
+  cursor: pointer;
+  color: white;
+}
